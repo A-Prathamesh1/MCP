@@ -1,0 +1,14 @@
+{
+    "servers": {
+        "memory": {
+            "type": "stdio",
+            "command": "C:\\Users\\praausek\\.local\\bin\\uv.EXE",
+            "args": [
+                "--directory",
+                "C:\\Users\\praausek\\Documents\\Courses\\PS_Global_AI_Engineer_Level_2\\Model Context Protocol\\MCP-BUILT-MEMORY-TRACKER",
+                "run",
+                "server.py"
+            ]
+        }
+    }
+}
